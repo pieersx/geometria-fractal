@@ -12,16 +12,16 @@ Regla para todos: **explicar sin leer**. Cada idea sigue el mismo orden: *idea e
 | 2 | ¿Qué es un fractal? | Camila | 1:00 |
 | 3 | Cinco palabras que vamos a usar | Camila | 1:00 |
 | 4 | Cinco técnicas, una aplicación | Camila | 0:30 |
-| 5–6 | Módulo 1: Mandelbrot y Julia | Pieers | 3:30 |
+| 5–6 | Módulo 1: Mandelbrot y Julia | Pieers | 3:00 |
 | 7 | Módulo 2: IFS y juego del caos | Emily | 2:00 |
-| 8–9 | Módulo 3: L-systems (2D, paso a paso y 3D) | Valeria | 2:30 |
-| 10–11 | Módulo 4: terreno fractal | Keyla | 2:30 |
+| 8–9 | Módulo 3: L-systems (2D, paso a paso y 3D) | Valeria | 2:00 |
+| 10–11 | Módulo 4: terreno fractal | Keyla | 2:00 |
 | 12 | Módulo 5: box-counting | Rodrigo | 2:00 |
-| 13 | Hilo conductor: la curva de Koch | Rodrigo | 1:00 |
-| 14 | Demostración en vivo | Pieers | 1:30 |
+| 13 | Hilo conductor: la curva de Koch | Rodrigo | 0:30 |
+| 14 | Demostración en vivo | Pieers | 1:00 |
 | 15–16 | Fortalezas, debilidades y conclusiones | Camila | 1:30 |
-| 17–18 | Referencias y preguntas | Todos | resto |
-| | **Total** | | **≈ 20:00** |
+| 17–18 | Referencias y preguntas | Todos | 2:30 |
+| | **Total** | | **≈ 20:00** (17:30 de exposición + 2:30 de preguntas) |
 
 📌 Ensayar el 01/12 **con cronómetro**. Si una persona pasa de su tiempo, se recorta la diapositiva 12 o la 13, nunca la demo (14).
 
