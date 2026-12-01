@@ -1,6 +1,6 @@
 # Guion de la exposición (20 minutos)
 
-**Presentación:** [geometria-fractal-presentacion.pdf](geometria-fractal-presentacion.pdf) · 14 diapositivas para exponer + 1 índice y 4 de respaldo (19 páginas) · **Fecha: 02/12/2026**
+**Presentación:** [geometria-fractal-presentacion.pdf](geometria-fractal-presentacion.pdf) · 14 diapositivas · **Fecha: 02/12/2026**
 
 Regla para todos: **explicar sin leer**. Cada idea sigue el mismo orden: *idea en una frase → ejemplo con números pequeños → qué se ve en la app*.
 
@@ -28,7 +28,7 @@ La historia de la exposición: **pregunta (la costa) → idea (reglas cortas) �
 
 📌 Quedan unos **3 minutos de margen** para preguntas. Ensayar con cronómetro. Si alguien se pasa, se recorta el módulo 2 o la diapositiva 12, **nunca la demo (11)**.
 
-📌 **Respaldo (páginas 15 a 19):** no se expone. Índice en la página 15: ejemplo numérico de Mandelbrot, CPU frente a GPU, validación del box-counting y referencias completas.
+📌 Sin anexo: la teoría, los ejemplos numéricos y las referencias completas están en el informe.
 
 ---
 
@@ -44,9 +44,9 @@ La historia de la exposición: **pregunta (la costa) → idea (reglas cortas) �
 
 **Mensaje:** se repite una fórmula sencilla y se pinta cada píxel según si «escapa» o no.
 
-- **Ejemplo con números:** con $c = 1$: $0 \to 1 \to 2 \to 5 \to 26$ escapa. Con $c = -1$: $0 \to -1 \to 0 \to -1$ se queda acotado (respaldo R1).
+- **Ejemplo con números:** con $c = 1$: $0 \to 1 \to 2 \to 5 \to 26$ escapa. Con $c = -1$: $0 \to -1 \to 0 \to -1$ se queda acotado (detalle en el informe).
 - **Por qué |z| > 2:** con $|c| \le 2$, si $|z|$ supera 2 la sucesión diverge con seguridad.
-- **GPU:** cada píxel es independiente y se calcula en paralelo: ≈ 40× más rápido que en la CPU a 1080p (respaldo R2).
+- **GPU:** cada píxel es independiente y se calcula en paralelo: ≈ 40× más rápido que en la CPU a 1080p (detalle en el informe).
 - **Límite:** con `float32` el zoom profundo se pixela y la app lo avisa.
 
 ## Diapositiva 6 · Emily (módulo 2)
@@ -80,7 +80,7 @@ La historia de la exposición: **pregunta (la costa) → idea (reglas cortas) �
 
 - **Pasos:** binarizar, cubrir con cajas de lado ε, contar las ocupadas *N(ε)* y repetir con varios ε. La **pendiente** de log *N* frente a log(1/ε) es *D*.
 - **Hilo conductor (10):** Koch se **genera** en el módulo 3 (teoría 1,262) y se **mide** en el módulo 5 (1,264, error 0,2 %).
-- **Ser honestos:** el resultado depende de la binarización y del rango de ε; un objeto real no es autosimilar hasta el infinito (respaldo R3).
+- **Ser honestos:** el resultado depende de la binarización y del rango de ε; un objeto real no es autosimilar hasta el infinito (detalle en el informe).
 
 ## Diapositiva 11 · Pieers (demostración en vivo)
 
