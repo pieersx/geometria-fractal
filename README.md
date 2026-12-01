@@ -47,6 +47,6 @@ Lee [CONTRIBUTING.md](CONTRIBUTING.md). Resumen: una rama por módulo, commits p
 ## Entregables
 
 - [ ] Informe en formato APA (impreso y PDF), con mínimo 2 artículos científicos
-- [ ] Presentación en PDF
-- [ ] Aplicación gráfica funcionando
+- [x] Presentación en PDF
+- [x] Aplicación gráfica funcionando (5 módulos en `main`; falta probarla en el equipo de la exposición)
 - [ ] Bitácora de uso de IA anexada al informe
