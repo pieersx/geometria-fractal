@@ -21,5 +21,6 @@ Completa la hora exacta de cada fila (formato 24 h).
 | 26/11/2026 | 10:02–10:21 (según git) | Claude (Claude Code) | Módulos 2 (juego del caos) y 5 (box-counting), capítulos 3, 6 y 8.2 y regeneración de los PDF | Pieers Pachas |
 | 26/11/2026 | 10:36–11:05 (según git) | Claude (Claude Code) | Revisión final: code-review, unificar el significado de r, umbral de Otsu, accesibilidad, glosario y botón «← Portada» | Pieers Pachas |
 | 26/11/2026 | 11:05–11:45 (aprox.) | Claude (Claude Code) | Comparación con otro trabajo, tablas de tiempos de los módulos 2 a 5 (capítulo 8) y ejemplos numéricos de los capítulos 2 a 6 | Pieers Pachas |
+| 01/12/2026 | 10:30–12:00 (aprox.) | Claude (Claude Code) y Piper (voz sintética local, modelo es_MX-claude-high) | Revisión de coherencia entre app, informe y PDF, coevaluación, guion del video y video demo con subtítulos y narración sintética (scripts en `docs/build/video/`) | Pieers Pachas |
 
 : Registro de uso de inteligencia artificial
