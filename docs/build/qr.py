@@ -11,8 +11,13 @@ MODULOS = {
     4: "modulos/04-terreno-fractal/",
     5: "modulos/05-dimension-fractal/",
 }
+EXTRA = {"app": "", "informe": "docs/informe/informe-geometria-fractal.pdf"}
 out = pathlib.Path(__file__).resolve().parent.parent / "informe" / "img"
 for n, ruta in MODULOS.items():
     img = qrcode.make(BASE + ruta, image_factory=qrcode.image.svg.SvgPathImage, border=1)
     img.save(out / f"qr-modulo-{n}.svg")
     print(f"qr-modulo-{n}.svg  ->  {BASE + ruta}")
+for nombre, ruta in EXTRA.items():
+    img = qrcode.make(BASE + ruta, image_factory=qrcode.image.svg.SvgPathImage, border=1)
+    img.save(out / f"qr-{nombre}.svg")
+    print(f"qr-{nombre}.svg  ->  {BASE + ruta}")

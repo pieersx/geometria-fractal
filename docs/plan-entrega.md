@@ -8,7 +8,7 @@ Documento vivo: se actualiza al cerrar cada tarea. Estado al 01/12/2026 (vísper
 | Entregable | Meta | Estado |
 |---|---|---|
 | Informe (APA) | 25–30 páginas, con capturas, 1–2 fórmulas y un diagrama por capítulo. Sin relleno. | PDF regenerado el 26/11 (57 páginas con portada, índices y anexo de la bitácora), con capturas reales. Falta la revisión de APA y ortografía |
-| Presentación | 14–17 diapositivas, poco texto y una imagen grande por diapositiva. PDF para compartir. | PDF regenerado el 26/11: 18 diapositivas para exponer (una más que la meta de 14–17, por la de vocabulario) y 14 de anexo de respaldo, 32 páginas en total. Faltan el enlace y el QR del video |
+| Presentación | 14–17 diapositivas, poco texto y una imagen grande por diapositiva. PDF para compartir. | Rehecha el 01/12: 14 diapositivas (dentro de la meta), sin anexo; con QR a la app y al informe. Falta el enlace del video |
 | Aplicación | 5 módulos funcionando | Los 5 módulos están integrados en `main` y revisados (código, textos y datos del informe). Falta la prueba en el equipo de la exposición |
 | Video | 1 video de 2–3 minutos con recorrido por los 5 módulos | Generado el 01/12 (1:26 sin voz y 1:55 con voz sintética), con `docs/build/video/`. Falta revisarlo y, si se quiere, grabar la voz propia. El enlace o QR aún no está en la presentación |
 | Bitácora de IA | Fecha, hora real, herramienta y tema de cada uso | Horas de Pieers completas hasta el 26/11 (11:45); falta registrar el uso de IA de los demás integrantes |
@@ -109,7 +109,7 @@ Una línea por persona, actualizada al cerrar cada tarea. Los commits y las rama
 | Cierre y conclusiones | Camila | 2 min |
 | Preguntas | Todos | resto |
 
-Diapositivas: 18 para exponer más un anexo de respaldo (no se expone), con el módulo en una diapositiva y la demo en vivo. Cada integrante debe poder explicar su algoritmo sin leer.
+Diapositivas: 14, sin anexo, con una diapositiva por módulo, el hilo conductor de Koch y la demo en vivo. Cada integrante debe poder explicar su algoritmo sin leer.
 
 ## 12. Decisión: el modo «paso a paso» solo en el módulo 1
 
