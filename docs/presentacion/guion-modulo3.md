@@ -1,6 +1,6 @@
 # Guion y guía del módulo 3 · L-systems
 
-Para la exposición del **02/12/2026**. Expone: **Valeria Flores**. Tiempo en la exposición: **2 minutos y medio** (diapositivas 8 y 9 del [guion general](guion-exposicion.md)).
+Para la exposición del **02/12/2026**. Expone: **Valeria Flores**. Tiempo en la exposición: **2 minutos** (diapositiva 7 del [guion general](guion-exposicion.md)). El guion de abajo está pensado para 2 minutos y medio: al ensayar, recorta lo último que mostrarías, empezando por el modo 3D.
 
 ## 1. Antes de empezar
 
