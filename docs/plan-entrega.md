@@ -91,12 +91,14 @@ Una línea por persona, actualizada al cerrar cada tarea. Los commits y las rama
 
 | Persona | Aporte entregado | Evidencia (rama o commit) |
 |---|---|---|
-| Pachas Auris, Pieers Fernando | | |
-| Cerna Aguilar, Emily Andrea | | |
-| Flores Cortez, Valeria Alexandra | | |
-| Sihuacollo Sierra, Keyla Noemi | | |
-| Puente Carmen, Rodrigo Joaquin | | |
-| Bada Watanave, Camila del Rosario | | |
+| Pachas Auris, Pieers Fernando | Módulo 1, estructura del repositorio, informe, presentación y PDF, portada y navegación, integración de los módulos 2 a 5 | casi todos los commits del repositorio (cuentas `pieersx`, `Pieers Pachas` y `sreeipx`); PR #7 a #19 |
+| Cerna Aguilar, Emily Andrea | Responsable del módulo 2. Pendiente de confirmar por ella: qué escribió y qué revisó | Sin commits propios en el repositorio. El prototipo entró por la PR #11 |
+| Flores Cortez, Valeria Alexandra | Responsable del módulo 3. Primera versión del módulo (PR #6, cerrada por obsoleta); el módulo integrado se rediseñó a partir de ella | PR #6 (`imquesitoO:main`); versión final en la PR #8 |
+| Sihuacollo Sierra, Keyla Noemi | Responsable del módulo 4. Terreno Diamond-Square original, base del módulo rediseñado | Commit «feat(modulo4): importar terreno fractal Diamond-Square de Keyla»; PR #3 |
+| Puente Carmen, Rodrigo Joaquin | Responsable del módulo 5. Pendiente de confirmar por él: qué escribió y qué revisó | Sin commits propios en el repositorio. El prototipo entró por la PR #10 |
+| Bada Watanave, Camila del Rosario | Integración y revisión de APA y ortografía. Pendiente de confirmar por ella | Sin commits propios en el repositorio |
+
+📌 La evidencia sale solo de `git log` y de las PR. Quien trabajó fuera de GitHub (por ejemplo, enviando archivos por chat) debe completar su fila a mano, sin exagerar.
 
 ## 11. Exposición (20 minutos)
 
