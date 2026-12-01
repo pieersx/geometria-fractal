@@ -93,6 +93,19 @@ body { counter-reset: sl; }
 .flow2 b { color:#c9a8ff; display:block; font-size:26px; margin-bottom:6px; }
 .flow2 .ar { flex:0 0 auto; background:none; font-size:40px; align-self:center; padding:0; color:#8a86ab; }
 .tag.resp { background:#1f4a5e; color:#d6f1ff; }
+
+/* ===== Modo presentación (pantalla). El PDF usa ?print y no aplica nada de esto ===== */
+body.present { background:#000; overflow:hidden; }
+body.present .s { position:absolute; left:50%; top:50%; margin:0; opacity:0; visibility:hidden; transform-origin:center; transition:opacity .45s ease, visibility .45s; page-break-after:auto; }
+body.present .s.on { opacity:1; visibility:visible; }
+body.present .st { opacity:0; transform:translateY(22px); transition:opacity .5s ease, transform .5s ease; }
+body.present .st.in { opacity:1; transform:none; }
+body.present .s.on h1, body.present .s.on h2 { animation:rise .6s ease both; }
+@keyframes rise { from { opacity:0; transform:translateY(-14px); } to { opacity:1; transform:none; } }
+.hud { display:none; }
+body.present .hud { display:block; position:fixed; right:18px; bottom:12px; color:#8a86ab; font:14px "DejaVu Sans",Arial,sans-serif; z-index:9; }
+body.present .bar { position:fixed; left:0; bottom:0; height:4px; background:#c9a8ff; transition:width .3s; z-index:9; }
+@media print { .hud, .bar { display:none !important; } }
 </style></head><body>
 
 <section class="s">
@@ -245,4 +258,44 @@ body { counter-reset: sl; }
   <p class="sub" style="margin-top:36px;font-size:20px">Referencias: Mandelbrot (1967) · Lindenmayer (1968) · Barnsley y Demko (1985) · Fournier et al. (1982) · Liebovitch y Toth (1989) · Hutchinson (1981) · Perlin (1985). Lista completa con DOI en el informe.</p>
   <p class="who">Todos</p>
 </section>
+
+<div class="hud" id="hud"></div><div class="bar" id="bar"></div>
+<script>
+/* Flechas, espacio o clic avanzan; ← retrocede; F pantalla completa; Inicio/Fin; ?print muestra todo (PDF). */
+(function(){
+  if (location.search.indexOf('print') >= 0) return;
+  var B = document.body; B.classList.add('present');
+  var slides = [].slice.call(document.querySelectorAll('.s'));
+  var SEL = '.txt > *, .col > *, li, .tri figure, .five figure, .flow2 > div:not(.ar), .qrs > div, .stat, .three > *, .big-img, .hero img';
+  var steps = slides.map(function(s){
+    var els = [].slice.call(s.querySelectorAll(SEL));
+    els.forEach(function(e){ e.classList.add('st'); });
+    return els;
+  });
+  var i = 0, j = 0;
+  function fit(){ var k = Math.min(innerWidth/1280, innerHeight/720);
+    slides.forEach(function(s){ s.style.transform = 'translate(-50%,-50%) scale(' + k + ')'; }); }
+  function draw(){
+    slides.forEach(function(s,n){ s.classList.toggle('on', n === i); });
+    steps.forEach(function(arr,n){ arr.forEach(function(e,m){ e.classList.toggle('in', n < i || (n === i && m < j)); }); });
+    document.getElementById('hud').textContent = (i+1) + ' / ' + slides.length;
+    document.getElementById('bar').style.width = ((i+1)/slides.length*100) + '%';
+    try { history.replaceState(null,'','#'+(i+1)); } catch(e){}
+  }
+  function next(){ if (j < steps[i].length) j++; else if (i < slides.length-1) { i++; j = 0; } draw(); }
+  function prev(){ if (j > 0) j--; else if (i > 0) { i--; j = steps[i].length; } draw(); }
+  addEventListener('keydown', function(e){
+    var k = e.key;
+    if (k==='ArrowRight'||k==='ArrowDown'||k===' '||k==='PageDown'||k==='Enter') { e.preventDefault(); next(); }
+    else if (k==='ArrowLeft'||k==='ArrowUp'||k==='PageUp'||k==='Backspace') { e.preventDefault(); prev(); }
+    else if (k==='Home') { i=0; j=0; draw(); }
+    else if (k==='End') { i=slides.length-1; j=steps[i].length; draw(); }
+    else if (k==='f'||k==='F') { document.fullscreenElement ? document.exitFullscreen() : B.requestFullscreen(); }
+  });
+  addEventListener('click', function(e){ if (e.target.closest('a')) return; next(); });
+  addEventListener('resize', fit);
+  var h = parseInt(location.hash.slice(1),10); if (h>=1 && h<=slides.length) { i=h-1; j=steps[i].length; }
+  fit(); draw();
+})();
+</script>
 </body></html>

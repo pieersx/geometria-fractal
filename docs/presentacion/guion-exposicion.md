@@ -115,3 +115,9 @@ La historia de la exposición: **pregunta (la costa) → idea (reglas cortas) �
 | ¿Usaron IA? | Sí, está registrado con fecha, hora y herramienta en el anexo del informe (bitácora); el video de respaldo tiene voz sintética (Piper), también declarada. |
 
 📌 Antes del ensayo, cada responsable revisa su sección con este guion y lo ajusta a su módulo terminado.
+
+## Presentar con animaciones (opcional)
+
+Abre `docs/build/slides.html` en Chrome (o <https://pieersx.github.io/geometria-fractal/docs/build/slides.html>) y pulsa **F** para pantalla completa.
+Cada pulsación de **→ / espacio / clic** hace aparecer el siguiente elemento; **←** retrocede; **Inicio/Fin** saltan. Si algo falla en el aula, usa el PDF: es idéntico, sin animación.
+El PDF se genera con `bash docs/build/build-slides.sh` (usa `?print`, que muestra todo).
